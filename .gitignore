@@ -49,3 +49,13 @@ prompt
 server.log
 # Skills directory
 /skills/
+
+# Uploads and extracts
+/uploads/
+/extracts/
+*.tar
+*.tar.gz
+*.tgz
+
+# Worklog
+worklog.md
